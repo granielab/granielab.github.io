@@ -11,6 +11,11 @@
     .video-duration { font-size:0.75em; font-weight:normal; margin-left:0.5em; }
     .video-note { font-size:0.9rem; }
     .video-steps summary { cursor:pointer; font-weight:600; padding:0.75rem 0; }
+    #science-videos { scroll-margin-top:7rem; margin-bottom:3rem; }
+    .science-anchor { display:block; scroll-margin-top:7rem; }
+    .science-language { display:flex; flex-wrap:wrap; align-items:center; gap:0.75rem; margin:1rem 0; }
+    .science-language select { font:inherit; padding:0.6rem; border:1px solid #64748b; border-radius:8px; }
+    [hidden] { display:none !important; }
     #video-guides { scroll-margin-top:5rem; }
   </style>
 </head>
@@ -35,6 +40,37 @@
 <section class="section" id="video-guides"><div class="container support-copy">
   <p class="eyebrow">Watch &amp; learn</p>
   <h2>DeepSync video guides</h2>
+  <article id="science-videos">
+    <span id="science-en" class="science-anchor"></span><span id="science-es" class="science-anchor"></span>
+    <h3>Breathing, sleep &amp; healthy aging <span class="video-duration">3:13 · English / Español</span></h3>
+    <p>Explore HRV, slow breathing, personal cadence responses, sleep influences, and what research can—and cannot—tell us about healthy aging.</p>
+    <div class="science-language" hidden>
+      <label for="science-language">Video language / Idioma del video</label>
+      <select id="science-language" aria-controls="science-panel-en science-panel-es">
+        <option value="en" lang="en">English</option><option value="es" lang="es">Español</option>
+      </select>
+    </div>
+    <div id="science-panel-en" class="science-version" lang="en">
+      <h4>English · Breathing, sleep &amp; healthy aging</h4>
+      <video class="support-video" controls playsinline preload="metadata" poster="assets/videos/deepsync-science-en.jpg" aria-label="DeepSync science video in English">
+        <source src="assets/videos/deepsync-science-en.mp4" type="video/mp4">
+        <track kind="captions" src="assets/videos/deepsync-science-en.vtt" srclang="en" label="English">
+        <a href="assets/videos/deepsync-science-en.mp4">Open the English video</a>
+      </video>
+      <p><a href="assets/videos/deepsync-science-en.mp4">Open English video</a> · <a href="assets/videos/deepsync-science-en-references.html">Papers &amp; full transcript</a> · <a href="assets/videos/deepsync-science-en.vtt" download>Captions</a></p>
+      <p class="video-note">Science prototype: illustrative graphics and real app screens with example data. Immediate breathing responses do not establish better sleep or longer life. More data does not automatically establish prediction accuracy.</p>
+    </div>
+    <div id="science-panel-es" class="science-version" lang="es">
+      <h4>Español · Respiración, sueño y envejecimiento saludable</h4>
+      <video class="support-video" controls playsinline preload="metadata" poster="assets/videos/deepsync-science-es.jpg" aria-label="Video científico de DeepSync en español">
+        <source src="assets/videos/deepsync-science-es.mp4" type="video/mp4">
+        <track kind="captions" src="assets/videos/deepsync-science-es.vtt" srclang="es" label="Español">
+        <a href="assets/videos/deepsync-science-es.mp4">Abrir el video en español</a>
+      </video>
+      <p><a href="assets/videos/deepsync-science-es.mp4">Abrir video en español</a> · <a href="assets/videos/deepsync-science-es-references.html">Publicaciones y transcripción</a> · <a href="assets/videos/deepsync-science-es.vtt" download>Subtítulos</a></p>
+      <p class="video-note">Prototipo científico: gráficos ilustrativos y pantallas reales de la app en inglés con datos de ejemplo. Una respuesta inmediata no demuestra mejor sueño ni mayor longevidad. Más datos no garantizan predicciones precisas.</p>
+    </div>
+  </article>
   <article id="first-breathing-session">
     <h3>Your first breathing session <span class="video-duration">2:32</span></h3>
     <p>Set up your Apple Watch, start the Watch and phone in order, follow DeepSync’s cues, and learn what to do while heartbeat data arrives.</p>
@@ -113,5 +149,31 @@
 </main>
 
 <footer><div class="container"><p>DeepSync is intended for general wellness and personal information, not medical diagnosis or treatment. Device-derived measurements and insights depend on compatibility, permissions, data availability, and measurement conditions.</p></div></footer>
+<script>
+(() => {
+  const select = document.getElementById('science-language');
+  const versions = [...document.querySelectorAll('.science-version')];
+  function choose(language) {
+    select.value = language;
+    versions.forEach(panel => {
+      const selected = panel.id === 'science-panel-' + language;
+      if (!selected) panel.querySelector('video').pause();
+      panel.hidden = !selected;
+    });
+  }
+  function fromHash() { choose(location.hash === '#science-es' ? 'es' : 'en'); }
+  select.parentElement.hidden = false;
+  select.addEventListener('change', () => {
+    choose(select.value);
+    history.replaceState(null, '', '#science-' + select.value);
+  });
+  window.addEventListener('hashchange', fromHash);
+  // Starting any guide pauses the others, avoiding overlapping narration.
+  document.querySelectorAll('video').forEach(video => video.addEventListener('play', () => {
+    document.querySelectorAll('video').forEach(other => { if (other !== video) other.pause(); });
+  }));
+  fromHash();
+})();
+</script>
 </body>
 </html>
