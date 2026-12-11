@@ -1,125 +1,79 @@
 WEBVTT
 
-1
-00:00:00.550 --> 00:00:05.286
-Deep Sync helps you explore how breathing relates to your body, sleep, and recovery.
+00:00:00.450 --> 00:00:02.925
+Let's get you ready for your first DeepSync session.
 
-2
-00:00:05.506 --> 00:00:10.178
-Your Watch measures the time between heartbeats. Your iPhone sets the breathing pace.
+00:00:03.245 --> 00:00:10.050
+Your Watch records heartbeat timing. Your iPhone guides the breathing. In Essential, start with the Breathe tab.
 
-3
-00:00:11.750 --> 00:00:14.545
-On your iPhone, open Deep Sync and tap Breathe.
+00:00:11.450 --> 00:00:16.207
+Tap Generate Session. Watch this short guide, or choose Skip video if you're ready.
 
-4
-00:00:14.765 --> 00:00:17.645
-Tap Generate Session, then review the instructions.
+00:00:16.527 --> 00:00:20.378
+Review the setup, then tap Start Session, or Start Experiment.
 
-5
-00:00:19.250 --> 00:00:21.959
-Set Mindfulness Breathe on your Watch to five minutes.
+00:00:20.378 --> 00:00:24.229
+This prepares the session. The breathing timer has not started.
 
-6
-00:00:22.179 --> 00:00:26.787
-Place your phone where you can see and hear it. Support your forearm, and keep your wrist still.
+00:00:25.600 --> 00:00:29.973
+Get comfortable. Support your forearm, and put your phone where you can see and hear it.
 
-7
-00:00:28.400 --> 00:00:30.939
-First, tap Breathe in Mindfulness on your Watch.
+00:00:30.293 --> 00:00:34.208
+On the Watch, open Mindfulness, choose Breathe, and set five
 
-8
-00:00:31.159 --> 00:00:34.679
-Immediately afterward, tap Start Breathing Cues on your iPhone.
+00:00:34.208 --> 00:00:38.123
+minutes. Keep Watch prompts low. You'll follow DeepSync instead.
 
-9
-00:00:34.899 --> 00:00:38.312
-Now settle your hands. The Watch records; Deep Sync guides.
+00:00:39.500 --> 00:00:43.724
+First, start Breathe on your Watch. Wait until it's running, and leave it running.
 
-10
-00:00:39.900 --> 00:00:43.484
-During Pre, breathe naturally. Your Watch is already sampling.
+00:00:44.044 --> 00:00:48.215
+Then, on your iPhone, tap Start iPhone Cues and Pre Phase.
 
-11
-00:00:43.704 --> 00:00:48.141
-Movement can interrupt these sensitive measurements. Keep your wrist and body still.
+00:00:48.215 --> 00:00:52.385
+Now settle your hands. The Watch measurements are sensitive to movement.
 
-12
-00:00:49.750 --> 00:00:54.550
-When Deep Sync changes to Pace, follow the iPhone's sounds, haptics, and visuals.
+00:00:53.800 --> 00:00:56.232
+During Pre, breathe naturally for one minute.
 
-13
-00:00:54.770 --> 00:00:59.506
-Ignore the Watch's vibrations and animation. Breathe gently, and stay still.
+00:00:56.552 --> 00:01:00.968
+When Pace begins, follow DeepSync's sounds, phone haptics, and visuals for
 
-14
-00:00:59.726 --> 00:01:01.262
-Here is a shortened example.
+00:01:00.968 --> 00:01:05.384
+three minutes. Ignore the Watch rhythm. Breathe gently, and stay still.
 
-15
-00:01:13.550 --> 00:01:16.195
-When Post begins, return to natural breathing.
+00:01:05.704 --> 00:01:10.973
+During Post, return to natural breathing for one minute. Keep still until the session ends.
 
-16
-00:01:16.415 --> 00:01:20.917
-Keep still until the session ends. Your Watch is still collecting heartbeat data.
+00:01:12.350 --> 00:01:14.825
+Here's a brief example of the DeepSync cues.
 
-17
-00:01:22.500 --> 00:01:25.935
-Finishing the breathing timer does not mean the results are ready.
+00:01:26.700 --> 00:01:30.039
+After breathing, your results may need a few minutes. DeepSync
 
-18
-00:01:26.155 --> 00:01:31.829
-Deep Sync waits for the Watch's heartbeat data to reach Apple Health. This can take several minutes.
+00:01:30.039 --> 00:01:33.377
+waits for Watch data to arrive through Apple Health.
 
-19
-00:01:32.049 --> 00:01:36.892
-When available, tap Check Health Now to check again. Repeated taps are not necessary.
+00:01:33.697 --> 00:01:38.145
+Use Check Health Now when available, or Close and Continue Later. Your
 
-20
-00:01:38.500 --> 00:01:41.401
-If you don't want to wait, tap Close and Continue Later.
+00:01:38.145 --> 00:01:42.593
+session stays saved; DeepSync checks again while open and when you return.
 
-21
-00:01:41.621 --> 00:01:46.379
-Your session is saved. Deep Sync checks again while it is open and when you return.
+00:01:44.000 --> 00:01:47.883
+Once analysis finishes, return to Breathe and look for Your response.
 
-22
-00:01:46.599 --> 00:01:49.159
-Pending data does not mean a zero result.
+00:01:48.203 --> 00:01:51.925
+Check data quality first. Compare Pre, Pace, and Post
 
-23
-00:01:50.750 --> 00:01:54.142
-When the data arrives, Deep Sync calculates your session results.
+00:01:51.925 --> 00:01:55.648
+only where measurements are available. Missing values aren't zero.
 
-24
-00:01:54.362 --> 00:01:57.946
-When you see Session analysis complete, tap View Latest Response.
+00:01:57.050 --> 00:02:02.661
+If you track sleep, review Today and Sleep the next morning. Look for patterns across several nights.
 
-25
-00:01:58.166 --> 00:02:01.793
-You can also find it in Breathe, under Latest Response, then Show.
+00:02:02.981 --> 00:02:05.701
+You can replay the guide whenever you need it.
 
-26
-00:02:03.400 --> 00:02:06.344
-In Breathing Response, check Signal and coverage first.
-
-27
-00:02:06.564 --> 00:02:12.601
-Then compare your heart rate variability, shown as R M S S D, across Pre, Pace, and Post.
-
-28
-00:02:12.821 --> 00:02:18.411
-Pre is your starting point. Pace shows the immediate response. Post shows what remains afterward.
-
-29
-00:02:18.631 --> 00:02:23.217
-Unavailable values are not zero, and one session does not prove better sleep.
-
-30
-00:02:24.800 --> 00:02:27.424
-If you track sleep, review Today the next morning.
-
-31
-00:02:27.644 --> 00:02:31.143
-Use Progress to explore patterns across your sessions and nights.
+00:02:05.701 --> 00:02:08.421
+For now, take it gently, and follow your phone.
