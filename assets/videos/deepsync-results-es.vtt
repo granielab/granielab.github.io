@@ -1,0 +1,184 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.973
+Tu sesión está guardada. Vamos a entender tu respuesta, empezando por
+
+00:00:03.973 --> 00:00:07.547
+la calidad de los datos, no por el tamaño del número.
+
+00:00:08.747 --> 00:00:12.844
+Pre muestra tu punto de partida al respirar naturalmente. Pace muestra
+
+00:00:12.844 --> 00:00:16.942
+la respuesta al ritmo de DeepSync. Post muestra qué permanece al
+
+00:00:16.942 --> 00:00:18.432
+volver a respirar naturalmente.
+
+00:00:18.732 --> 00:00:22.590
+Compara la misma fase entre sesiones similares. Pre y Post duran
+
+00:00:22.590 --> 00:00:26.448
+un minuto, menos que Pace, por lo que sus valores no
+
+00:00:26.448 --> 00:00:27.500
+son totalmente intercambiables.
+
+00:00:28.700 --> 00:00:33.531
+La variabilidad de la frecuencia cardíaca, o VFC, describe cómo cambia
+
+00:00:33.531 --> 00:00:38.363
+el tiempo entre latidos normales, en milisegundos. SDNN resume la dispersión
+
+00:00:38.363 --> 00:00:43.194
+de esos intervalos. RMSSD se centra en las diferencias entre latidos
+
+00:00:43.194 --> 00:00:43.633
+consecutivos.
+
+00:00:43.933 --> 00:00:47.784
+Son medidas distintas. Los valores de cada fase no equivalen a
+
+00:00:47.784 --> 00:00:51.635
+las lecturas de SDNN que Salud de Apple registra por separado.
+
+00:00:52.835 --> 00:00:56.509
+El gráfico de respuesta muestra los intervalos entre latidos a lo
+
+00:00:56.509 --> 00:01:00.183
+largo del tiempo. Las líneas divisorias señalan Pre, Pace y Post.
+
+00:01:00.183 --> 00:01:03.523
+Al seguir el ritmo, puede aparecer una onda más regular.
+
+00:01:03.823 --> 00:01:08.663
+Una línea más alta significa un intervalo más largo, no necesariamente
+
+00:01:08.663 --> 00:01:13.503
+mayor variabilidad. Este gráfico suavizado no muestra SDNN ni RMSSD en
+
+00:01:13.503 --> 00:01:14.383
+tiempo real.
+
+00:01:15.583 --> 00:01:19.594
+Los espacios vacíos de la línea indican muestras ausentes en el
+
+00:01:19.594 --> 00:01:23.606
+gráfico. No significan que el corazón se detuvo. El movimiento, mal
+
+00:01:23.606 --> 00:01:27.618
+contacto, un inicio tardío o datos incompletos pueden interrumpir el registro;
+
+00:01:27.618 --> 00:01:30.900
+el gráfico por sí solo no identifica la causa.
+
+00:01:31.200 --> 00:01:34.754
+Lee el mensaje de calidad de cada fase. Puede haber un
+
+00:01:34.754 --> 00:01:37.984
+gráfico aunque una fase no permita calcular una medida fiable.
+
+00:01:39.184 --> 00:01:42.831
+Un guion significa no disponible: no es cero ni una mala
+
+00:01:42.831 --> 00:01:46.479
+puntuación de salud. Cada fase se evalúa por separado. A veces
+
+00:01:46.479 --> 00:01:50.126
+se puede usar un tramo continuo; otras veces no hay suficientes
+
+00:01:50.126 --> 00:01:50.789
+datos válidos.
+
+00:01:51.089 --> 00:01:55.071
+Espera si la sincronización sigue pendiente. La próxima vez, apoya el
+
+00:01:55.071 --> 00:01:59.053
+brazo, ajusta bien el Watch e inicia Respirar antes de las
+
+00:01:59.053 --> 00:02:02.673
+guías del iPhone. No rellenes los huecos con valores inventados.
+
+00:02:03.873 --> 00:02:07.688
+Una mayor variabilidad en reposo puede ser alentadora frente a tu
+
+00:02:07.688 --> 00:02:11.503
+patrón habitual. Pero más alto no siempre es mejor: influyen la
+
+00:02:11.503 --> 00:02:15.318
+respiración, la duración del registro, el ritmo cardíaco y los errores
+
+00:02:15.318 --> 00:02:16.012
+de medición.
+
+00:02:16.312 --> 00:02:20.700
+La respiración lenta puede aumentar la variabilidad. La investigación también relaciona
+
+00:02:20.700 --> 00:02:25.087
+valores bajos con riesgo cardiovascular. Es un indicador indirecto, no un
+
+00:02:25.087 --> 00:02:29.475
+diagnóstico ni prueba de que una sesión mejoró tu salud cardíaca.
+
+00:02:30.675 --> 00:02:35.583
+Como orientación, una revisión de adultos sanos encontró promedios en registros
+
+00:02:35.583 --> 00:02:40.492
+cortos de unos cincuenta milisegundos para SDNN y cuarenta y dos
+
+00:02:40.492 --> 00:02:41.384
+para RMSSD.
+
+00:02:41.684 --> 00:02:45.606
+Son ejemplos de estudios, no límites normales ni objetivos para tus
+
+00:02:45.606 --> 00:02:46.676
+fases más cortas.
+
+00:02:47.876 --> 00:02:52.123
+En un estudio de cinco minutos en reposo, adultos de sesenta
+
+00:02:52.123 --> 00:02:56.371
+y cinco a setenta y cuatro años tuvieron promedios de veintiocho
+
+00:02:56.371 --> 00:02:59.460
+a treinta para SDNN, y diecinueve para RMSSD.
+
+00:02:59.760 --> 00:03:03.984
+Una revisión no encontró un rango universal para adultos mayores. Tu
+
+00:03:03.984 --> 00:03:07.056
+historial comparable importa más que un límite aislado.
+
+00:03:08.256 --> 00:03:12.788
+Los deportistas también varían. Un estudio pequeño de veinticinco futbolistas jóvenes
+
+00:03:12.788 --> 00:03:17.320
+encontró promedios de cinco minutos en reposo de unos ciento treinta
+
+00:03:17.320 --> 00:03:21.440
+y dos para SDNN y ochenta y nueve para RMSSD.
+
+00:03:21.740 --> 00:03:25.276
+Es un grupo específico, no una norma para deportistas ni una
+
+00:03:25.276 --> 00:03:26.561
+meta que debas alcanzar.
+
+00:03:27.761 --> 00:03:31.732
+Busca sesiones cómodas y constantes, con mediciones de buena calidad. Observa
+
+00:03:31.732 --> 00:03:35.702
+tu respuesta junto con el sueño, el estrés, el ejercicio y
+
+00:03:35.702 --> 00:03:36.785
+cómo te sientes.
+
+00:03:37.085 --> 00:03:41.350
+Puedes repetir esta guía en Tu respuesta. Desactiva la reproducción automática
+
+00:03:41.350 --> 00:03:45.615
+cuando quieras, o toca Omitir video para volver ahora a tus
+
+00:03:45.615 --> 00:03:46.003
+resultados.

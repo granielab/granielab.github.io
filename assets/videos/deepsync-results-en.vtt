@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.909
+Your session is saved. Let's understand your response, starting with the
+
+00:00:03.909 --> 00:00:07.099
+quality of the data, not the size of the number.
+
+00:00:08.299 --> 00:00:12.708
+Pre is your starting point, while breathing naturally. Pace shows your
+
+00:00:12.708 --> 00:00:17.118
+response to DeepSync's rhythm. Post shows what remains after returning to
+
+00:00:17.118 --> 00:00:17.920
+natural breathing.
+
+00:00:18.220 --> 00:00:22.532
+Compare the same phase across similar sessions. The one-minute Pre and
+
+00:00:22.532 --> 00:00:26.844
+Post windows are shorter than Pace, so their values are not
+
+00:00:26.844 --> 00:00:27.628
+perfectly interchangeable.
+
+00:00:28.828 --> 00:00:34.139
+HRV means variation in the time between normal heartbeats, measured in
+
+00:00:34.139 --> 00:00:39.451
+milliseconds. SDNN describes the overall spread of those intervals. RMSSD focuses
+
+00:00:39.451 --> 00:00:43.313
+on differences from one beat to the next.
+
+00:00:43.613 --> 00:00:48.580
+They describe different features. DeepSync's phase values are not the same
+
+00:00:48.580 --> 00:00:51.741
+as Apple Health's separate background SDNN readings.
+
+00:00:52.941 --> 00:00:57.200
+The breathing response graph shows heartbeat intervals over time. The dividing
+
+00:00:57.200 --> 00:01:01.459
+lines mark Pre, Pace, and Post. During paced breathing, you may
+
+00:01:01.459 --> 00:01:03.395
+see a more regular wave.
+
+00:01:03.695 --> 00:01:08.900
+A higher line means a longer interval, not automatically higher HRV.
+
+00:01:08.900 --> 00:01:14.105
+This smoothed graph is not a live SDNN or RMSSD trace.
+
+00:01:15.305 --> 00:01:19.308
+Blank breaks in the line show missing plotted samples. They do
+
+00:01:19.308 --> 00:01:23.310
+not mean your heart stopped. Motion, poor contact, late recording, or
+
+00:01:23.310 --> 00:01:27.312
+incomplete data can interrupt the record; the graph alone cannot tell
+
+00:01:27.312 --> 00:01:28.404
+you the cause.
+
+00:01:28.704 --> 00:01:32.224
+Read the phase quality message. A drawing can still appear even
+
+00:01:32.224 --> 00:01:35.424
+when a phase cannot be used for a reliable metric.
+
+00:01:36.624 --> 00:01:41.083
+A dash means unavailable, not zero and not a bad health
+
+00:01:41.083 --> 00:01:45.541
+score. Each phase is checked separately. Sometimes an uninterrupted portion is
+
+00:01:45.541 --> 00:01:48.784
+usable; sometimes there is not enough accepted data.
+
+00:01:49.084 --> 00:01:53.048
+Wait if syncing is pending. Next time, support your arm, keep
+
+00:01:53.048 --> 00:01:57.012
+the Watch snug, and start Watch Breathe before the iPhone cues.
+
+00:01:57.012 --> 00:01:59.175
+Never fill gaps with guessed numbers.
+
+00:02:00.375 --> 00:02:04.724
+Higher resting HRV can be encouraging relative to your own usual
+
+00:02:04.724 --> 00:02:09.074
+pattern. But higher is not always better: breathing, recording length, heart
+
+00:02:09.074 --> 00:02:11.447
+rhythm, and measurement errors all matter.
+
+00:02:11.747 --> 00:02:16.728
+Slow breathing can increase HRV. Research also links lower HRV with
+
+00:02:16.728 --> 00:02:21.709
+cardiovascular risk. It is an indirect research marker, not a diagnosis
+
+00:02:21.709 --> 00:02:25.784
+or proof that one session improved your heart health.
+
+00:02:26.984 --> 00:02:33.637
+For orientation, a healthy-adult review reported short-recording averages near fifty milliseconds
+
+00:02:33.637 --> 00:02:37.267
+for SDNN and forty-two for RMSSD.
+
+00:02:37.567 --> 00:02:41.472
+These are study examples, not normal limits or targets for your
+
+00:02:41.472 --> 00:02:42.537
+shorter breathing phases.
+
+00:02:43.737 --> 00:02:49.258
+In one five-minute resting study, adults aged sixty-five to seventy-four averaged
+
+00:02:49.258 --> 00:02:54.276
+about twenty-eight to thirty for SDNN, and nineteen for RMSSD.
+
+00:02:54.576 --> 00:02:58.847
+A review found no universal reference range for older adults. Your
+
+00:02:58.847 --> 00:03:02.341
+own comparable history matters more than a single cutoff.
+
+00:03:03.541 --> 00:03:09.191
+Athletes vary too. One small study of twenty-five young male soccer
+
+00:03:09.191 --> 00:03:14.841
+players reported five-minute resting averages near one hundred thirty-two for SDNN
+
+00:03:14.841 --> 00:03:16.896
+and eighty-nine for RMSSD.
+
+00:03:17.196 --> 00:03:20.090
+That is one group, not an athlete standard or a goal
+
+00:03:20.090 --> 00:03:21.143
+you need to reach.
+
+00:03:22.343 --> 00:03:26.789
+Aim for comfortable, consistent sessions and clean measurements. Track your
+
+00:03:26.789 --> 00:03:30.791
+response alongside sleep, stress, exercise, and how you feel.
+
+00:03:31.091 --> 00:03:34.489
+You can replay this guide in Your response. Turn off automatic
+
+00:03:34.489 --> 00:03:37.887
+playback when you're ready, or use Skip video to return to
+
+00:03:37.887 --> 00:03:38.813
+your results now.

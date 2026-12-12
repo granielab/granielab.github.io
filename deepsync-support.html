@@ -11,7 +11,7 @@
     .video-duration { font-size:0.75em; font-weight:normal; margin-left:0.5em; }
     .video-note { font-size:0.9rem; }
     .video-steps summary { cursor:pointer; font-weight:600; padding:0.75rem 0; }
-    #science-videos, #first-breathing-session { scroll-margin-top:7rem; margin-bottom:3rem; }
+    #results-videos, #science-videos, #first-breathing-session { scroll-margin-top:7rem; margin-bottom:3rem; }
     .science-anchor { display:block; scroll-margin-top:7rem; }
     .science-language { display:flex; flex-wrap:wrap; align-items:center; gap:0.75rem; margin:1rem 0; }
     .science-language select { font:inherit; padding:0.6rem; border:1px solid #64748b; border-radius:8px; }
@@ -40,6 +40,11 @@
 <section class="section" id="video-guides"><div class="container support-copy">
   <p class="eyebrow">Watch &amp; learn</p>
   <h2>DeepSync video guides</h2>
+<article id="results-videos"><span id="results-en" class="science-anchor"></span><span id="results-es" class="science-anchor"></span><h3>Understand your breathing response <span class="video-duration">English / Español</span></h3><p>Understand Pre, Pace and Post, heartbeat-interval graphs, gaps, unavailable values, SDNN and RMSSD. Large-text portrait guides with spoken narration, an Essential app panel and clearly labeled illustrations.</p><div class="science-language" hidden><label for="results-language">Video language / Idioma del video</label><select id="results-language" aria-controls="results-panel-en results-panel-es"><option value="en">English</option><option value="es">Español</option></select></div><div id="results-panel-en" lang="en"><h4>English · Understand your response · 3:40</h4>
+<video class="support-video" controls playsinline preload="metadata" poster="assets/videos/deepsync-results-en.jpg?v=results-134" aria-label="Understand your response"><source src="assets/videos/deepsync-results-en.mp4?v=results-134" type="video/mp4"><track kind="captions" src="assets/videos/deepsync-results-en.vtt?v=results-134" srclang="en" label="English"><a href="assets/videos/deepsync-results-en.mp4?v=results-134">Understand your response</a></video>
+<p><a href="assets/videos/deepsync-results-en.mp4?v=results-134">Open video</a> · <a href="assets/videos/deepsync-results-en-references.html">Studies &amp; transcript</a></p><p class="video-note">Study values are examples, not normal limits or targets for your phases. Duration, posture, breathing, age and data quality change the measurements. There is no universal range for older adults or athletes. An increase during breathing does not prove improved cardiovascular health.</p></div><div id="results-panel-es" lang="es"><h4>Español · Entiende tu respuesta · 3:47</h4>
+<video class="support-video" controls playsinline preload="metadata" poster="assets/videos/deepsync-results-es.jpg?v=results-134" aria-label="Entiende tu respuesta"><source src="assets/videos/deepsync-results-es.mp4?v=results-134" type="video/mp4"><track kind="captions" src="assets/videos/deepsync-results-es.vtt?v=results-134" srclang="es" label="Español"><a href="assets/videos/deepsync-results-es.mp4?v=results-134">Entiende tu respuesta</a></video>
+<p><a href="assets/videos/deepsync-results-es.mp4?v=results-134">Abrir video</a> · <a href="assets/videos/deepsync-results-es-references.html">Estudios y transcripción</a></p><p class="video-note">Los valores de estudios son ejemplos, no límites normales ni metas para tus fases. La duración, postura, respiración, edad y calidad de los datos cambian las medidas. No existe un rango universal para adultos mayores ni deportistas. Una subida durante la respiración no demuestra una mejora cardiovascular.</p></div></article>
   <article id="science-videos">
     <span id="science-en" class="science-anchor"></span><span id="science-es" class="science-anchor"></span>
     <h3>Breathing, sleep &amp; healthy aging <span class="video-duration">3:13 · English / Español</span></h3>
@@ -208,6 +213,7 @@
     choose('en');
     fromHash();
   }
+  setupLanguageChoice('results');
   setupLanguageChoice('science');
   setupLanguageChoice('first-session');
   // Only one guide may play at a time, even across language selectors.
